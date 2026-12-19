@@ -11,8 +11,16 @@ This page contains the *Curriculum Vitae* of [Lorenzo Pegorari](https://github.c
 ## Dependencies
 
 This repo requires:
-- xelatex (with: `sudo apt install texlive-xetex`)
-- fontawesome5 (with: `sudo apt install texlive-fonts-extra`)
+- xelatex, with:
+    - for Debian/Ubuntu:
+    ```sudo apt install texlive-xetex```
+    - for Fedora:
+    ```sudo dnf install texlive-xetex```
+- fontawesome, with:
+    - for Debian/Ubuntu:
+    ```sudo apt install texlive-fonts-extra```
+    - for Fedora:
+    ```sudo dnf install texlive-collection-fontsextra```
 
 Then simply running `./compile.sh` should build everything correctly.
 
